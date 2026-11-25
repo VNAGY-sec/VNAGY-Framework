@@ -8,6 +8,16 @@ VNAGY is a non‑reconstructable, isolated, concept‑only public repository. Op
 ## Purpose
 A modular offline‑first security framework providing structural, conceptual, and non‑operational components for behavioral correlation, signal normalization, and deterministic anomaly evaluation.
 
+
+## Target Domains & Technical Applicability
+
+VNAGY is engineered for resource-constrained, security-critical Linux environments where external connectivity cannot be assumed and deterministic runtime behavior is mandatory.
+
+* **Industrial Control Systems (ICS) & OT Endpoints:** Provides local syscall-level telemetry (`eBPF`/`auditd`) and deterministic state evaluation on isolated operational nodes without requiring outbound cloud connectivity.
+* **Embedded Linux & Yocto-Based Devices:** Operates within strict memory and CPU quotas using sandboxed module isolation, preventing resource exhaustion and lateral propagation across edge hardware.
+* **Air-Gapped & High-Assurance Infrastructure:** Supports strictly unidirectional telemetry export to external SIEM systems, eliminating inbound attack vectors and remote management surfaces.
+* **Regulatory & Audit-Critical Environments (EU CRA / NIS2):** Enforces reproducible, formally verified (`Z3 SMT`) security invariants and immutable local audit trails required for deterministic compliance verification.
+* 
 ---
 
 ## Contents
