@@ -17,7 +17,7 @@ VNAGY is engineered for resource-constrained, security-critical Linux environmen
 * **Embedded Linux & Yocto-Based Devices:** Operates within strict memory and CPU quotas using sandboxed module isolation, preventing resource exhaustion and lateral propagation across edge hardware.
 * **Air-Gapped & High-Assurance Infrastructure:** Supports strictly unidirectional telemetry export to external SIEM systems, eliminating inbound attack vectors and remote management surfaces.
 * **Regulatory & Audit-Critical Environments (EU CRA / NIS2):** Enforces reproducible, formally verified (`Z3 SMT`) security invariants and immutable local audit trails required for deterministic compliance verification.
-* 
+
 ---
 
 ## Contents
