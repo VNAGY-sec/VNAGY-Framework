@@ -149,6 +149,25 @@ https://github.com/VNAGY-sec-ViktorijaN/VNAGY-Framework/tree/main/VNAGY/LICENSE
 - STRIDE & MITRE Mapping  
 - Conceptual heuristics (non‑operational)
 
+
+
+## Published Technical Specifications & Research Artifacts (Zenodo)
+
+All formal specifications, architectural standards, and verification artifacts are permanently archived on Zenodo under open access (**CC BY-NC-ND 4.0**):
+
+| Document Title | Type | Version | Date | Scope |
+| :--- | :--- | :--- | :--- | :--- |
+| **VNAGY Security Architecture and Behavioral Detection Standard** | Standard | `v1.5` | Nov 27, 2026 | Deterministic offline-first detection & architectural baseline |
+| **VNAGY Coding Standard Specification (`VNAGY-SE-CS-STD-001`)** | Report | `v1.5` | Nov 27, 2026 | Core coding rules, zero-panic constraints & safety invariants |
+| **Verified Autonomy: Industrial-Grade Formal Verification of the VNAGY Agent** | Specification | `v1.1` | Nov 10, 2026 | Memory-safe local telemetry agent & formal verification proofs |
+| **VNAGY: A Secure-by-Design, Offline-First Local Telemetry Agent** | Whitepaper | `v1.2` | Nov 7, 2026 | Temporal safety verification & empirical evaluation |
+| **VNAGY-EDGE: Architectural Extension to Yocto-Based Embedded Systems** | Technical Doc | `v1.0` | Nov 4, 2026 | Resource-constrained embedded Linux & Yocto deployment model |
+| **Formal Verification of the VNAGY Canonical System Architecture** | Artifact Pkg | `v1.2` | Oct 16, 2026 | Formal specification & industrial robustness verification |
+| **VNAGY Security Engineering Handbook: Python & Rust Edition** | Handbook | `v1.1` | Oct 15, 2026 | Engineering manual for modular Python & Rust implementations |
+| **VNAGY Canonical System Architecture** | Specification | `v1.3` | Oct 7, 2026 | Canonical directory layout & structural module contracts |
+
+* **Zenodo Community / Search:** [VNAGY Offline-First Security Framework on Zenodo](https://zenodo.org)
+
 All documentation is symbolic and non‑reconstructable.
 
 ---
