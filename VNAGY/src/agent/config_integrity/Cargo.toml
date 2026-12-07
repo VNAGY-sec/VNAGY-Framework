@@ -1,0 +1,17 @@
+# Crate manifest for the deterministic configuration integrity module.
+[package]
+name = "config_integrity"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Derive macro support for structured domain errors.
+thiserror = "1.0"
+# Serialization and deserialization support for integrity records and outcomes.
+serde = { version = "1.0", features = ["derive"] }
+# Deterministic memory zeroization for decoded digest buffers.
+zeroize = "1.8"
+# Shared policy definitions and bounded file inspection from the OS integration layer.
+os_api = { path = "../../integration/os_api" }
+# Single-pass streaming cryptographic digest calculation and algorithm types.
+hash_verification = { path = "../hash_verification" }
