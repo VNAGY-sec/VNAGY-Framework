@@ -1,0 +1,17 @@
+# Crate manifest for VNAGY agent core evaluation and pipeline orchestration.
+[package]
+name = "agent-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Structured error types for agent state and pipeline operations.
+thiserror = "1.0"
+# Serialization support for signals and payloads.
+serde = { version = "1.0", features = ["derive"] }
+# OS signal dispatch bridge layer.
+bridges = { path = "../../integration/bridges" }
+# AEAD cryptography, BLAKE3 KDF, and replay-protected payloads.
+crypto = { path = "../crypto" }
+# Central policy definitions and OS interfaces.
+os_api = { path = "../../integration/os_api" }
