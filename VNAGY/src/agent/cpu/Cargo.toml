@@ -1,0 +1,18 @@
+# Crate manifest for deterministic CPU load and leaky-bucket stress analysis.
+[package]
+name = "cpu-analysis"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "cpu-analysis"
+path = "src/main.rs"
+
+[dependencies]
+# Shared OS telemetry structures and authoritative CPU policy definitions.
+os_api = { path = "../../integration/os_api" }
+# Derive macro support for structured domain errors.
+thiserror = "1.0"
