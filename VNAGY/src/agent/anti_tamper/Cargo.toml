@@ -1,0 +1,14 @@
+# Package manifest for the VNAGY anti-tamper subsystem.
+[package]
+name = "anti_tamper"
+version = "0.1.0"
+edition = "2021"
+
+# Crate dependencies for typed errors, serialization, zeroization, constant-time comparison, OS boundary access, and multi-hash verification.
+[dependencies]
+thiserror = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+zeroize = { version = "1.7", features = ["zeroize_derive"] }
+subtle = "2.6.1"
+os_api = { path = "../../integration/os_api" }
+hash_verification = { path = "../hash_verification" }
