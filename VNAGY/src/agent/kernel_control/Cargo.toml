@@ -1,0 +1,13 @@
+[package]
+name = "agent-kernel_control"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "agent-kernel_control"
+path = "src/main.rs"
+
+[dependencies]
+libc = "0.2"
+os_api = { path = "../../integration/os_api" }
+thiserror = "1.0"
