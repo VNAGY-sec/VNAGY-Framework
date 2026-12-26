@@ -227,16 +227,19 @@ While research concepts may be studied, **the formal test suite, execution scrip
 
 ## Commercial & Research Engagement Policy
 
+- **Whole-System Licensing Only:** The **VNAGY Framework** is licensed exclusively as a complete, unified, standalone deterministic system — never split or unbundled into isolated modules.
 - **Engagement Models:** B2B technology licensing, sponsored R&D, and formal verification consulting.
-- **IP Ownership:** 100% of operational source code, mathematical models (M-Module), and proprietary logic remain the exclusive intellectual property of **Viktorija Nađ**.
-- **NDA Requirement:** Deep technical walkthroughs, proprietary benchmarks, and operational access are strictly conditioned upon a signed Non-Disclosure Agreement (NDA).
+- **IP Ownership & No Source Code Disclosure:** 100% of operational source code, mathematical models (M-Module), and proprietary logic remain the exclusive intellectual property of **Viktorija Nađ**. No source code handover or IP transfer is granted.
+- **NDA & Binary Delivery Requirement:** Deep technical walkthroughs, proprietary benchmarks, and evaluation/production access via closed-source compiled installation packages are strictly conditioned upon a signed Non-Disclosure Agreement (NDA).
 - **Public Scope:** This repository provides non-operational structural baselines and verification proofs under **CC BY-NC-ND 4.0**.
-- 
+
+---
 
 Background in Physics & Applied Science (J. J. Strossmayer University of Osijek) applied to Deterministic, Offline-First Security Architecture.
 
- **Academic & Physics Background:** Quantum mechanics & low-dimensional nanomaterials research (CroRIS).
-**Cybersecurity R&D:** Creator and Chief Architect of the **VNAGY Security Framework** (`VNAGY-sec`).
+- **Academic & Physics Background:** Quantum mechanics & low-dimensional nanomaterials research (CroRIS).
+- **Cybersecurity R&D:** Creator and Chief Architect of the **VNAGY Security Framework** (`VNAGY-sec`).
+
 
 
 
