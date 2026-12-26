@@ -3,6 +3,8 @@
 A modular offline‑first security framework for local behavioral correlation, signal analysis, and deterministic anomaly evaluation.  
 VNAGY is a non‑reconstructable, isolated, concept‑only public repository. Operational logic is private.
 
+[ORCID] [ORCID] (https://orcid.org/0009-0007-7136-4839) | [YouTube](https://www.youtube.com/watch?v=GlcBbqc1LaE&list=PLFgvcbi07oi4&index=15) | [Zenodo](https://zenodo.org/communities/vnagy-framework/records?q=&l=list&p=1&s=10&sort=newest)
+
 ---
 
 ## Purpose
